@@ -1,0 +1,8 @@
+# Only the app is published. Everything else here is a private test page.
+*
+!.gitignore
+!.nojekyll
+!index.html
+!client-zip.js
+!people.json
+!preview.png
